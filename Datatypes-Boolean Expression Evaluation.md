@@ -26,13 +26,13 @@ To write a Python program that evaluates and prints the results of boolean and a
     print("d:", d)
 
 ## Output
-a is False
-
-b is True
-
-c: 2
-
-d: 9
+    a is False
     
+    b is True
+    
+    c: 2
+    
+    d: 9
+        
 ## Result
 Thus, a Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was written and executed successfully, and the output was verified.
