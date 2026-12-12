@@ -13,8 +13,7 @@ To write a Python program to read a string from the user and then print it.
     
     print(men_stepped_on_the_moon)
 ## Output
-Enter a string: Neil Armstrong
-
-Neil Armstrong
+    Enter a string: Neil Armstrong
+    Neil Armstrong
 ## Result
 Thus, a Python program to read a string from the user and print it was written and executed successfully, and the output was verified.
