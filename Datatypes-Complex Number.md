@@ -23,15 +23,15 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## Output
 
-Enter the real part: 3
-
-Enter the imaginary part: 4
-
-Complex number: (3+4j)
-
-Real part: 3.0
-
-Imaginary part: 4.0
+    Enter the real part: 3
+    
+    Enter the imaginary part: 4
+    
+    Complex number: (3+4j)
+    
+    Real part: 3.0
+    
+    Imaginary part: 4.0
 
 ## Result
 Thus, a Python program to create a complex number from two integers and print it along with its real and imaginary parts was written and executed successfully, and the output was verified.
